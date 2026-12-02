@@ -1,0 +1,11 @@
+{
+  "name": "agenttap",
+  "owner": { "name": "Ayan Bandyopadhyay" },
+  "plugins": [
+    {
+      "name": "agenttap",
+      "source": "./",
+      "description": "Capture Claude Code sessions as Parquet traces for RL environment building."
+    }
+  ]
+}

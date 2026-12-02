@@ -1,0 +1,6 @@
+{
+  "hooks": {
+    "AfterAgent": [{ "matcher": "*", "hooks": [{ "type": "command", "command": "agenttap hook gemini-cli", "timeout": 30 }] }],
+    "SessionEnd": [{ "matcher": "*", "hooks": [{ "type": "command", "command": "agenttap hook gemini-cli", "timeout": 30 }] }]
+  }
+}
